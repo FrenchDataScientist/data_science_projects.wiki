@@ -9,3 +9,6 @@
 ## Feature Engineering
 
 [#1 | Calculating Walking Distance Between Two Geolocated Points](https://github.com/FrenchDataScientist/data_science_projects/wiki/Feature-Engineering--%23-1-%7C-Calculating-Walking-Distance-Between-Two-Geolocated-Points)
+
+## Data Visualisation
+[#1 | Visualizing Geolocated Data Points Heatmap]
