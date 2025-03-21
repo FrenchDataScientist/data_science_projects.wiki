@@ -2,8 +2,10 @@
 
 Context | df1 & df1 two dataframes already defined. We want to divide the values contained in two columns in df1 & df2 where the denominator might be zero or NaN. 
 
+Define the lambda function to handle division with a zero or NaN denominator
 `safe_division = lambda x, y: x / y if pd.notnull(y) and y != 0 else x`
 
+Apply the function to create a new column in df1
 `df1['division_result'] = df1.apply(lambda row: safe_division(row['col1'], row['col2']), axis=1)`
 
 ## When to use ?
