@@ -1,4 +1,4 @@
-# Data Preprocessing # 1 | Create a bolean column comparing values between 2 columns
+# Data Preprocessing # 1 | Generate Binary Match Column
 
 ## Use Case : Identifying Missing or Mismatched Data
 
